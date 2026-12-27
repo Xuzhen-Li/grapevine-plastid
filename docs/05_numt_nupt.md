@@ -18,6 +18,10 @@ Hou et al. (JIPB 2025, full text) examined cytonuclear interactions during grape
 
 They also wrote that they identified 84 candidate genes associated with mitochondrial–nuclear interactions by GWAS, including *PFD1*, and that “there are significantly more cytonuclear interaction genes near NUMTs than in other genomic regions.”
 
+![Characteristics of NUMTs and NUPTs in grapes: length and number distributions in four grape populations and their positions on nuclear chromosomes.](../figures/verified_20261224/cytonuclear2025_fig3_numt_nupt.png)
+
+*Characteristics of NUMTs and NUPTs in grapes: length and number distributions in four grape populations and their positions on nuclear chromosomes.* Hou S, Xu X, Dong Y et al. (2025). The cytonuclear interactions during grapevine domestication. *Journal of Integrative Plant Biology* 67, Fig. 3. [doi:10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968). Licence: CC BY 4.0; reproduced unchanged.
+
 Oatk (Zhou et al. 2025, abstract) lists “DNA exchange between organelles” among the insights from 195 plant species. That is a cross-species observation from the Oatk paper, not a grape count.
 
 The same GSAT abstract noted that NUMTs in thale cress “strongly affected the frequency evaluation of the homologous structures in the mitogenome,” while MTPTs “had no effects on the assessment of the MMGs,” “while the effects of NUMTs in rice were relatively weak.” Abstract only.

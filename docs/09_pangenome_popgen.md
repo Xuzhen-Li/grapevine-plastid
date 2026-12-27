@@ -6,6 +6,10 @@ This is the “how these genomes are used in pangenome and population work” ch
 
 Hou et al. (JIPB 2025, full text) explicitly built a pan-mitogenome and a pan-plastome from 33 long-read assemblies (chapter 8): Grapepan_mt v.1.0 (1.28 Mb, about twice one mitogenome, 144 segments from the Bmng reference) and Grapepan_cp v.1.0 (138 kb, “about the same size as a single plastid genome,” 31 segments). They used those graphs together with haplotype-resolved nuclear genomes to count NUMTs and NUPTs and to run GWAS for cytonuclear interaction (chapter 5). Figure S1 of that paper is a Bandage drawing of the pan-chloroplast structure.
 
+![Pan-mitogenome and structural variation in grapevine populations: (A) circular representation of the grapevine pan-mitogenome; (B) phylogenetic tree and mitochondrial gene content of 33 Vitis accessions.](../figures/verified_20261224/cytonuclear2025_fig1_grape_pan_mitogenome.png)
+
+*Pan-mitogenome and structural variation in grapevine populations: (A) circular representation of the grapevine pan-mitogenome; (B) phylogenetic tree and mitochondrial gene content of 33 Vitis accessions.* Hou S, Xu X, Dong Y et al. (2025). The cytonuclear interactions during grapevine domestication. *Journal of Integrative Plant Biology* 67, Fig. 1. [doi:10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968). Licence: CC BY 4.0; reproduced unchanged.
+
 If a later project wants to restart a similar analysis on a public HPC, the method-level ingredients visible in that paper are: long-read organelle assembly for each accession, a union / graph representation of the 33 organelle genomes, mapping of nuclear long reads or assemblies to call NUMTs/NUPTs, and association tests. Exact software versions and parameters should be taken from that paper’s Methods, which are in the full text we opened; this chapter does not re-type an unreplicated command line. Private laboratory folders are not included here.
 
 The Materials and Methods section of the same paper (PMC full text) names the tools actually used for that 33-accession assembly, not a general recommendation:

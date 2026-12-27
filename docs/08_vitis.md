@@ -6,6 +6,10 @@ This chapter is a reading list of *Vitis* organelle papers we opened, with only 
 
 Jansen et al. (2006, full text, doi:10.1186/1471-2148-6-32) sequenced the complete chloroplast genome of *Vitis vinifera* (160,928 bp; chapter 1) and used 61 protein-coding genes to place Vitaceae. The abstract says parsimony and likelihood phylogenies “provide strong support for the placement of Vitaceae as sister to the remaining rosids,” while the position of Myrtales and eurosid I monophyly depended on taxon sampling and method.
 
+![Circular maps of the complete chloroplast genomes of Vitis flexuosa (A) and V. amurensis (B), with genes colour-coded by function.](../figures/verified_20261224/vitisplastome2024_fig2_chloroplast_maps.png)
+
+*Circular maps of the complete chloroplast genomes of Vitis flexuosa (A) and V. amurensis (B), with genes colour-coded by function.* Kim JH, Kim K, Kim Y et al. (2024). Chloroplast Genomes of Vitis flexuosa and Vitis amurensis: Molecular Structure, Phylogenetic, and Comparative Analyses for Wild Plant Conservation. *Genes* 15, Fig. 2. [doi:10.3390/genes15060761](https://doi.org/10.3390/genes15060761). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
+
 ## Chloroplast population studies
 
 Arroyo-García et al. (2006, abstract only, doi:10.1111/j.1365-294x.2006.03049.x) is titled “Multiple origins of cultivated grapevine (*Vitis vinifera* L. ssp. *sativa*) based on chloroplast DNA polymorphisms.” We have the abstract, not the full text, so haplotype counts and maps should be quoted from that abstract or from a later full text, not reconstructed from memory.
@@ -22,6 +26,10 @@ Sequencing was on the Ion Proton system: “422.5 million single-end reads (mean
 
 Zecca et al. (2012, abstract only, doi:10.1016/j.ympev.2011.11.015) is titled “The timing and the mode of evolution of wild grapes (*Vitis*).” We did not copy divergence-time numbers from memory; quote the abstract or open the full text before using a date.
 
+![Sliding-window nucleotide diversity (Pi) across chloroplast genomes of V. vinifera varieties (window 600 bp, step 200 bp), with the LSC, IRa, SSC and IRb regions marked.](../figures/verified_20261224/vvplastome2024_fig4_nucleotide_diversity_full.png)
+
+*Sliding-window nucleotide diversity (Pi) across chloroplast genomes of V. vinifera varieties (window 600 bp, step 200 bp), with the LSC, IRa, SSC and IRb regions marked.* Sharko F, Petrova K, Patrushev M et al. (2024). Chloroplast Genome Variation and Phylogenetic Relationships of Autochthonous Varieties of Vitis vinifera from the Don Valley. *International Journal of Molecular Sciences* 25, Fig. 4. [doi:10.3390/ijms25189928](https://doi.org/10.3390/ijms25189928). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
+
 ## Organelle pangenomes of 33 accessions (2025)
 
 Hou et al. (JIPB 2025, full text) assembled mitogenomes and plastid genomes from material described in the paper first as 33 samples in four groups, then as 34 grapevine mitochondrial and plastid genomes (Tables S1, S2 and S4, read 27 November 2026, CST, from the Europe PMC supplementary file, each list the same 33 accessions and no 34th, so the “34” in that Methods sentence is unexplained) (wine, table, *V. vinifera* ssp. *sylvestris*, and *Vitis* wild relatives). They reported:
@@ -37,6 +45,14 @@ The JIPB sentence that continues “while TEs accounted for about 87% (Tables S4
 A 2020 *Scientific Reports* paper (full text, doi:10.1038/s41598-020-72799-6) reconstructs DNA-based genealogy of Nebbiolo, Barbera and other cultivars; it is not treated here as an organelle-methods paper unless a chloroplast result is quoted from its text. PLOS ONE 2023 (full text, doi:10.1371/journal.pone.0283324) is “Species relationships within the genus *Vitis* based on molecular and morphological data.” A 2017 paper (abstract, doi:10.1007/s00438-017-1353-x) compares four Georgian grape cultivars at whole-genome scale, and a 2018 *BMC Plant Biology* paper (full text, doi:10.1186/s12870-018-1351-0; official title: *Genetic diversity analysis of cultivated and wild grapevine (Vitis vinifera L.) accessions around the Mediterranean basin and Central Asia*) analyses genetic diversity of cultivated and wild grapevine around the Mediterranean basin and Central Asia (the phrase “Black Sea” is not in that title or abstract); those are diversity papers, not organelle assemblers. We do not pull unreplicated numbers from them in this chapter.
 
 Pipia et al. (2023, *Vitis* 62(4): 193–201; journal page and PDF read 27 November 2026, CST; doi:10.5073/vitis.2023.62.193-201), “Complete chloroplast genome sequencing of *Vitis vinifera* subsp. *sylvestris* – wild ancestors of cultivated grapevines,” sequenced eleven wild accessions with Illumina: eight from Europe and the Mediterranean basin and three from Georgia (Borjomi, Dusheti, Qsovrisi). The three Georgian samples were each 160,928 bp (Table 3 writes 160.928) and the AAA haplotype; most European and Mediterranean samples were GTA, and the Greek sample was ATA. The DOI printed in the PDF header uses a slash (10.5073/vitis.2023/62.193-201). That form is not registered: Crossref and doi.org return 404, while the dotted form above is registered with DataCite and doi.org redirects it to the journal page. A later Pipia et al. 2024 OENO One paper (doi:10.20870/oeno-one.2024.58.4.8087; title *Plastid genomics of wild grapevines (Vitis vinifera subsp. sylvestris) of Georgia the cradle of viticulture*) was title-matched on Crossref but it is not taught here.
+
+![An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.](../figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
+
+*An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.* Photo: AnRo0002, 2014. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A20140606Vitis_vinifera_subsp._sylvestris05.jpg). Licence: CC0; reproduced unchanged.
+
+![Ripe dark blue fruit clusters and leaves of the Amur grape (Vitis amurensis).](../figures/verified_20261224/P_vitis_amurensis_ripe_grapes.jpg)
+
+*Ripe dark blue fruit clusters and leaves of the Amur grape (Vitis amurensis).* Photo: Steffen Bauer SaatPilot. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AVitis_amurensis_%28Amur_grape%29%2C_ripe_dark_blue_grapes_%28SaatPilot%29.jpg). Licence: CC BY 4.0; reproduced unchanged.
 
 ## Claim–source table
 

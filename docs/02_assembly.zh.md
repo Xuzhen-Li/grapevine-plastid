@@ -28,6 +28,10 @@ get_organelle_from_reads.py -1 forward.fq -2 reverse.fq -o plastome_output -R 15
 
 **PMAT**（Bi 等 2024，全文）面向低覆盖度 HiFi。摘要写：在 13 个有代表性的植物线粒体基因组上做了从头组装，并写作者的评估认为 “PMAT only requires 1× HiFi sequencing data to obtain a complete plant mitogenome.” README（https://github.com/bichangwei/PMAT）补充：也可用 HiFi/CLR/ONT，也可组装叶绿体或动物线粒体；有一步式 `autoMito`，失败时用 `graphBuild`。这两种模式我们都没有实跑。
 
+![用 PMAT 组装的四种真双子叶植物线粒体基因组的组装图与比对图（拟南芥、向日葵、苹果、欧洲菟丝子）。](../figures/verified_20261224/pmat2024_fig3_eudicot_mitogenome_graphs.png)
+
+*用 PMAT 组装的四种真双子叶植物线粒体基因组的组装图与比对图（拟南芥、向日葵、苹果、欧洲菟丝子）。* Bi C, Shen F, Han F 等（2024），*Horticulture Research* 11，Fig. 3。[doi:10.1093/hr/uhae023](https://doi.org/10.1093/hr/uhae023)。许可：CC BY 4.0；原样转载，未改动。
+
 **Oatk**（Zhou 等 2025，Genome Biology 正式发表，全文；优先用这篇而不是 2024 预印本）摘要写了三块：基于 syncmer 的组装器、profile-HMM 识别细胞器、在组装图里找 “best supported path”。作者报告了 195 种植物的细胞器组装，并讨论结构复杂度、异质性和细胞器之间的 DNA 交换。README（https://github.com/c-zhou/oatk）写明面向 PacBio HiFi（不是 CLR/ONT）。示例：
 
 ```
@@ -35,6 +39,10 @@ oatk -k 1001 -c 30 -t 8 --nhmmscan /bin/nhmmscan -m embryophyta_mito.fam -p embr
 ```
 
 其中 `-c 30` 是拟南芥示例，不是葡萄默认值。同一 README 写 `-c` 应按核基因组覆盖度的 5–10 倍来设，以帮助滤掉核序列和 NUMT。
+
+![Oatk 得到的质体基因组结构：四个代表性质体基因组的组装图（含拟南芥典型的 LSC-IRa-SSC-IRb 结构）、195 个质体基因组的汇总统计，以及读段自比对图。](../figures/verified_20261224/oatk2025_fig2_plastome_assembly_graphs_v3.png)
+
+*Oatk 得到的质体基因组结构：四个代表性质体基因组的组装图（含拟南芥典型的 LSC-IRa-SSC-IRb 结构）、195 个质体基因组的汇总统计，以及读段自比对图。* Zhou C, Brown M, Blaxter M 等（2025），*Genome Biology* 26，Fig. 2。[doi:10.1186/s13059-025-03676-6](https://doi.org/10.1186/s13059-025-03676-6)。许可：CC BY 4.0；从渲染的文章页面裁出图本身，内容未改动。
 
 **HiMT**（Tang 等 2025，全文）面向 HiFi 的“一键”叶绿体和线粒体组装，摘要写它会自动估计覆盖度，并用固定 k-mer 前缀降低计算量，可在普通笔记本上使用，带 GUI。论文写明 GitHub（https://github.com/tang-shuyuan/HiMT）对非商业用户免费。README 示例：`himt assemble -i hifi.fa -o output_dir -t 10`，并记录了 `-d ONT/CLR`。使用前请同时看论文里的许可说明。
 

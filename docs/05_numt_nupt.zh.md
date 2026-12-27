@@ -6,6 +6,10 @@ GSAT 摘要（He 等 2023，第一作者是 He W，不是 Wang；题为 “Maste
 
 Hou 等（JIPB 2025，全文）在 33 份葡萄材料上报告：共检测到 212–431 个 NUMT 和 95–205 个 NUPT；NUMT 在栽培葡萄中更多且他们写受到强选择，NUPT 则在野生葡萄中占主导。GWAS 找到 84 个与线粒体—核互作相关的候选基因，其中包括 *PFD1*，并且互作基因更常出现在 NUMT 附近。
 
+![葡萄中 NUMT 与 NUPT 的特征：四个葡萄群体中的长度与数量分布，以及它们在核染色体上的位置。](../figures/verified_20261224/cytonuclear2025_fig3_numt_nupt.png)
+
+*葡萄中 NUMT 与 NUPT 的特征：四个葡萄群体中的长度与数量分布，以及它们在核染色体上的位置。* Hou S, Xu X, Dong Y 等（2025），*Journal of Integrative Plant Biology* 67，Fig. 3。[doi:10.1111/jipb.13968](https://doi.org/10.1111/jipb.13968)。许可：CC BY 4.0；原样转载，未改动。
+
 Oatk（2025，摘要）在 195 种植物的结果中提到细胞器之间的 DNA 交换，这是跨物种观察，不是葡萄的计数。GSAT 摘要（2023）写拟南芥中 NUMT 会明显影响同源结构频率的估计，MTPT 则不影响 MMG 评估；我们只有摘要。
 
 同一篇 GSAT 摘要后半句是 “while the effects of NUMTs in rice were relatively weak”，应与拟南芥那一半一起读，不要写成 NUMT 在各物种影响都一样强。

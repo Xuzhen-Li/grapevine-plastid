@@ -6,6 +6,10 @@ Plant mitochondrial DNA is often better reported as a graph than as one circle. 
 
 Kozik et al. (2019, full text) titled their paper “The alternative reality of plant mitochondrial DNA: One ring does not rule them all.” The work is an explicit argument against treating a single master circle as the default description of plant mtDNA.
 
+![Recombination across repeats turns the major isoform of a plant mitochondrial genome into minor isoforms.](../figures/verified_20261224/S11_mito2019_fig5_isoform_recombination_schematic.png)
+
+*Recombination across repeats turns the major isoform of a plant mitochondrial genome into minor isoforms.* Kozik A et al. (2019). The alternative reality of plant mitochondrial DNA: one ring does not rule them all. *PLOS Genetics* 15, Fig. 5 (schematic part). [doi:10.1371/journal.pgen.1008373](https://doi.org/10.1371/journal.pgen.1008373) (PMC6742443). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 Gualberto and Newton (2017, abstract) already framed the biology: recombination at repeats “generate[s] subgenomic forms and extensive genomic variation even within the same species.”
 
 Fischer et al. (2022, full text, doi:10.1093/nargab/lqac027), titled “Graph-based models of the *Oenothera* mitochondrial genome capture the enormous complexity of higher plant mitochondrial DNA organization,” is a worked example of encoding that complexity as a graph.
@@ -17,6 +21,10 @@ He et al. (2023, abstract only, first author He W, not Wang; title “Master gra
 GetOrganelle’s abstract (Jin et al. 2020, full text) states that the toolkit “filters and disentangles the assembly graph, and produces all possible configurations of circular organelle genomes.” The full text also notes “labeled assembly graphs for user-friendly manual completion and correction.”
 
 Oatk (Zhou et al. 2025, full text) “leverages a new search method to find the best supported path through the assembly graph,” and discusses structural complexity and heteroplasmy across 195 plant species.
+
+![Mitogenome structures from Oatk: assembly graphs for representative mitogenomes, distances between repeats, gene-count statistics and minicircle read counts.](../figures/verified_20261224/oatk2025_fig3_mitogenome_assembly_graphs.png)
+
+*Mitogenome structures from Oatk: assembly graphs for representative mitogenomes, distances between repeats, gene-count statistics and minicircle read counts.* Zhou C, Brown M, Blaxter M et al. (2025). Oatk: a de novo assembly tool for complex plant organelle genomes. *Genome Biology* 26, Fig. 3. [doi:10.1186/s13059-025-03676-6](https://doi.org/10.1186/s13059-025-03676-6). Licence: CC BY 4.0; reproduced unchanged.
 
 PMAT’s README documents a `graphBuild` mode: if autoMito “fails to generate the assembly graph,” “you can use this command to manually select seeds for assembly.” We have not run that mode.
 

@@ -14,6 +14,10 @@ Chapter 5 records that the GSAT abstract (He et al. 2023, not Wang) found NUMTs 
 
 We did not open a grape-specific heteroplasmy-frequency table. Any grape heteroplasmy rate is **[待确认]** until a paper is read for that number.
 
+![Heteroplasmy segregates as cells divide, until daughter cells become homoplasmic.](../figures/verified_20261224/S10_inheritance2025_fig3_heteroplasmy_segregation.png)
+
+*Heteroplasmy segregates as cells divide, until daughter cells become homoplasmic.* Chung KP (2025). *Plant Physiology*, Fig. 3. [doi:10.1093/plphys/kiaf168](https://doi.org/10.1093/plphys/kiaf168) (PMC12079397). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 ## Predicting C-to-U (and, in some plant clades, U-to-C) RNA editing
 
 The PREPACT 3.0 paper (Lenz, Hein and Knoop 2018, full text, doi:10.1186/s12859-018-2244-9) states:
@@ -25,6 +29,10 @@ PREPACT 2.0 (Lenz and Knoop 2013, full text) likewise refers to “up to thousan
 **PREP-Mt** (Mower 2005, full text, doi:10.1186/1471-2105-6-96) is titled “PREP-Mt: predictive RNA editor for plant mitochondrial genes.” Its abstract discusses identifying “C to U RNA editing sites in plant mitochondrial protein-coding genes.”
 
 These tools predict or catalogue editing sites on organelle sequences. We did not run them. PREP-Mt’s abstract also says prediction “could reduce or even eliminate the need for experimental determination of editing sites for many sequences.” For a new *Vitis* accession we still treat transcriptome validation as the check that a predicted site is actually edited, and we mark any claim that prediction can replace that check as **[待确认]** for grape.
+
+![Pentatricopeptide repeat (PPR) proteins and C-to-U RNA editing in plant organelles.](../figures/verified_20261224/G11_M089_ppr_organelle_rna_editing_PMC13326993_fig1.jpg)
+
+*Pentatricopeptide repeat (PPR) proteins and C-to-U RNA editing in plant organelles.* Wu M, Cai M, Zhai R et al. (2026). *Journal of Integrative Plant Biology*, Fig. 1. [doi:10.1111/jipb.70217](https://doi.org/10.1111/jipb.70217) (PMC13326993). Licence: CC BY 4.0; reproduced unchanged.
 
 ## Claim–source table
 
