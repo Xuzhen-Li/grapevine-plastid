@@ -2,9 +2,9 @@
 
 [English](KNOWLEDGE_MAP.md) · [主页](../README.md)
 
-本页是把本仓库当作植物质体和线粒体基因组知识库的入口：讲清主要概念，按分析步骤列出工具及其论文或仓库，并给出一条参考流程。葡萄（*Vitis*）是贯穿始终的例子。每个工具更细的内容在 [`docs/01_overview.zh.md`](01_overview.zh.md) 到 [`docs/09_pangenome_popgen.zh.md`](09_pangenome_popgen.zh.md) 和[目录表](../catalog/CATALOG.tsv)里，本页都给出链接。
+本页是植物质体与线粒体基因组知识库的导览入口。文中梳理了核心结构与分析概念，按分析步骤列出常用工具及其原始论文或代码仓库，并以葡萄（*Vitis*）为例串联出一条参考分析流程。各工具的详细说明见 [`docs/01_overview.zh.md`](01_overview.zh.md) 至 [`docs/09_pangenome_popgen.zh.md`](09_pangenome_popgen.zh.md) 以及[目录表](../catalog/CATALOG.tsv)，正文中均附有对应链接。
 
-本页凡是引用论文的句子，都对照该论文核对过（摘要，图则核对全文）。涉及工具仓库的句子对照该仓库的 README。论文列在[本页用到的来源](#本页用到的来源)。这里没有任何私有或未发表的数据。
+凡引用文献的表述均已对照原论文核实（一般核对摘要，涉及图件时核对全文）；涉及软件仓库的说明均对照对应 README 核实。完整文献列表见[本页用到的来源](#本页用到的来源)。本页不含任何私有或未发表数据。
 
 ## 目录
 
@@ -25,7 +25,7 @@
 | 3 | [概念总览](figures/guide/03_organelle_concepts_schematic.png) | 质体基因组四段结构与 IR 边界、线粒体重复序列与子环、NUPT 与 NUMT、RNA 编辑与异质性 | 为本仓库绘制的示意图，CC BY 4.0。只有质体各区长度和 113 个不重复基因这一计数是真实数据（Jansen 等 2006） |
 | 4 | [参考流程图](figures/guide/04_reference_route.png) | [参考流程](#参考流程)的八个步骤和示例工具 | 为本仓库绘制的示意图，CC BY 4.0 |
 
-图注和绘制图 3、图 4 的脚本在 [`figures/guide/`](figures/guide/README.zh.md)。
+完整图注及图 3、图 4 的绘图脚本保存在 [`figures/guide/`](figures/guide/README.zh.md)。
 
 ![概念总览](figures/guide/03_organelle_concepts_schematic.png)
 
@@ -33,52 +33,52 @@
 
 ### 质体基因组：四段结构
 
-- 大多数陆地植物的质体（叶绿体）基因组呈一个环，分四段：大单拷贝区（LSC）、小单拷贝区（SSC），以及把它们隔开的两份反向重复（IRa 和 IRb）。酿酒葡萄（*Vitis vinifera*）质体基因组长 160,928 bp，反向重复每份 26,358 bp，小单拷贝区 19,065 bp，大单拷贝区 89,147 bp；基因内容和顺序与烟草等许多未重排的被子植物质体基因组相同（Jansen 等 2006）。
-- 之后报道的两个葡萄质体基因组布局几乎一样：Kyoho 长 160,928 bp，LSC 89,148 bp，SSC 19,072 bp，IR 26,354 bp（Guo 等 2020a）；它的芽变 Feng Zao 长 160,927 bp（Guo 等 2020b）。所以同一物种不同组装之间差几个碱基是常见的，本身不说明结构不同。
-- 图 1 把同样的四段结构画成了另一个物种的图谱，图 3 的 A 图画了 *Vitis* 的数字。
-- 本仓库：[第 1 章](01_overview.zh.md)，以及原创绘图 [`figures/F1_vitis_plastome_four_part.svg`](../figures/F1_vitis_plastome_four_part.svg)。
+- 大多数陆地植物的质体（叶绿体）基因组可映射为单一环状分子，呈典型的四段式结构：大单拷贝区（LSC）与小单拷贝区（SSC）被两份反向重复序列（IRa 和 IRb）隔开。酿酒葡萄（*Vitis vinifera*）质体基因组全长 160,928 bp，包含 89,147 bp 的 LSC、19,065 bp 的 SSC 以及两份各长 26,358 bp 的 IR；其基因组成和排列顺序与烟草等许多未发生重排的被子植物质体基因组一致（Jansen 等 2006）。
+- 后续发表的两个葡萄质体基因组尺寸几乎相同：品种 Kyoho 全长 160,928 bp，其中 LSC 为 89,148 bp、SSC 为 19,072 bp、IR 为 26,354 bp（Guo 等 2020a）；其芽变品种 Feng Zao 全长 160,927 bp（Guo 等 2020b）。同种不同组装间出现数个碱基的长度差异十分常见，本身并不意味着结构重排。
+- 图 1 以另一物种的环状图谱展示了这一四段式布局，图 3 的 A 图则标出了 *Vitis* 的具体数值。
+- 更多背景见[第 1 章](01_overview.zh.md)及原创绘图 [`figures/F1_vitis_plastome_four_part.svg`](../figures/F1_vitis_plastome_four_part.svg)。
 
 ### 反向重复边界与 IR 移动
 
-- 反向重复与单拷贝区之间的边界在不同类群里可以移动。比较 52 个科的被子植物、裸子植物和蕨类中 69 对近缘种后发现，IR 内基因的同义替换速率平均比单拷贝区基因慢 3.7 倍；从单拷贝区移入 IR 的基因速率变低，从 IR 移出到单拷贝区的基因速率变高（Zhu 等 2016）。
-- 连接点图可以把这类移动画出来：IRscope 能画出最多十个叶绿体基因组在反向重复与短、长单拷贝区连接处附近的结构（Amiryousefi 等 2018）；Chloroplot 能显示两份 IR 之间的少量错配（Zheng 等 2020）。
-- 长重复序列会使短读长组装完整质体基因组变难，出现错误组装和假的重排；ptGAUL 就是为用长读长解决这个问题而写的流程（Zhou 等 2023）。
-- 本仓库：[第 3 章](03_graphs_conformations.zh.md)（图结构与替代构型）和[第 4 章](04_annotation_visualization.zh.md)（连接点图）。
+- 反向重复区与单拷贝区之间的边界在不同类群中会发生移动。对来自 52 个科的被子植物、裸子植物和蕨类共 69 对近缘种的比较表明，IR 区基因的同义替换速率平均比单拷贝区基因低 3.7 倍；由单拷贝区移入 IR 的基因替换速率下降，而由 IR 移出至单拷贝区的基因替换速率升高（Zhu 等 2016）。
+- 连接点图可直观呈现这类边界变化。IRscope 能够同时绘制多达十个叶绿体基因组在反向重复区与短、长单拷贝区交界处的结构图（Amiryousefi 等 2018），Chloroplot 则可标出两份 IR 拷贝之间的少量错配（Zheng 等 2020）。
+- 长重复序列会增加短读长组装完整质体基因组的难度，容易引发错误组装与假性重排；长读长流程 ptGAUL 正是针对这一问题开发的（Zhou 等 2023）。
+- 更多内容见[第 3 章](03_graphs_conformations.zh.md)（图结构与替代构型）和[第 4 章](04_annotation_visualization.zh.md)（连接点图）。
 
 ### 植物线粒体基因组：重组与多分子结构
 
-- 被子植物线粒体基因组异常多变，因为涉及重复序列的重组会产生亚基因组形式，在同一物种内也有很大变异（Gualberto 和 Newton 2017）。
-- 在莴苣中，许多重复序列对是重组位点，产生多种排列方式（异构体）；长读长和短读长数据显示每个物种都有一组复杂的异构体，*Lactuca sativa* 线粒体 DNA 的显微观察看到线状、分支和环状分子，作者的结论是单个环状图并不能准确描述它（Kozik 等 2019）。图 2 转载了他们的异构体图。
-- 大小和结构差别很大。已完整测序的植物线粒体基因组大小跨度超过 100 倍，从 *Viscum scurruloideum* 的 66 kb 到 *Silene conica* 的 11,000 kb，有些物种是线状或多染色体的基因组（Wu 等 2022）。*Silene* 最大的两个基因组为 6.7 和 11.3 Mb，分别有 59 和 128 个环状映射染色体（Sloan 等 2012）；黄瓜线粒体基因组（1685 kb）呈三个基本自主的环状染色体，长 1556、84 和 45 kb（Alverson 等 2011）。
-- 图模型可以直接描述这种结构：水稻和拟南芥的主图（He 等 2023），以及三个月见草（*Oenothera*）基因组的重复序列对模型（Fischer 等 2022）。
-- 葡萄方面：*V. vinifera* 线粒体基因组长 773,279 nt，*Vitis* 叶绿体基因组的 42.4% 已整合进来（Goremykin 等 2009）；33 份葡萄材料的长读长组装中，线粒体基因组从 663.16 kb（*V. rotundifolia*）到 817.37 kb（品种 Carmenere），含 108 到 129 个基因（Hou 等 2025）。
-- 本仓库：[第 1 章](01_overview.zh.md)、[第 3 章](03_graphs_conformations.zh.md)，以及原创绘图 [`figures/F4_mitogenome_graph_schematic.svg`](../figures/F4_mitogenome_graph_schematic.svg)。
+- 被子植物线粒体基因组具有高度动态性，重复序列介导的重组可产生多种亚基因组分子，甚至在同一物种内部也能产生基因组变异（Gualberto 和 Newton 2017）。
+- 在莴苣中，大量重复序列对充当重组位点，产生多种替代排列方式（异构体）。长读长与短读长数据联合分析显示，每个物种内均存在复杂的异构体集合；对 *Lactuca sativa* 线粒体 DNA 的显微观察也看到了线状、分支状与环状分子，作者据此认为单一环状图谱无法准确描述植物线粒体基因组（Kozik 等 2019）。图 2 转载了该研究的异构体示意图。
+- 植物线粒体基因组的规模与构型差异悬殊。已完整测序的物种基因组大小跨度超过 100 倍，从 *Viscum scurruloideum* 的 66 kb 到 *Silene conica* 的 11,000 kb，部分物种呈线状或多染色体构型（Wu 等 2022）。*Silene* 属中最大的两个基因组分别为 6.7 和 11.3 Mb，对应 59 和 128 个环状映射染色体（Sloan 等 2012）；黄瓜线粒体基因组（1685 kb）则映射为 3 个基本自主的环状染色体，长度分别为 1556、84 和 45 kb（Alverson 等 2011）。
+- 图模型可直接刻画此类复杂结构，例如面向水稻和拟南芥构建的主图模型（He 等 2023），以及应用于三个月见草（*Oenothera*）基因组的重复序列对模型（Fischer 等 2022）。
+- 在葡萄中，*V. vinifera* 线粒体基因组全长 773,279 nt，整合了 42.4% 的 *Vitis* 叶绿体基因组序列（Goremykin 等 2009）。对 33 份葡萄材料的长读长组装显示，线粒体基因组长度介于 663.16 kb（*V. rotundifolia*）与 817.37 kb（品种 Carmenere）之间，包含 108 到 129 个基因（Hou 等 2025）。
+- 更多内容见[第 1 章](01_overview.zh.md)、[第 3 章](03_graphs_conformations.zh.md)及原创绘图 [`figures/F4_mitogenome_graph_schematic.svg`](../figures/F4_mitogenome_graph_schematic.svg)。
 
 ### NUPT 与 NUMT
 
-- NUPT 是核基因组中来自质体的 DNA 序列；与质体起源时的那次大规模转移不同，它们的形成是一个持续的过程，有证据表明存在阶段性形成、扩增和长期固定，并且倾向与某些转座子超家族重叠（Carretero-Paulet 等 2026）。对 30 个被子植物物种的调查显示，NUPT 由持续和阶段性两种机制共同形成（Marczuk-Rojas 等 2025）。NUMT 是对应的线粒体 DNA 插入；对九个植物物种的调查发现 Numt 插入在外显子区域富集（Ko 和 Kim 2016）。
-- 对包括葡萄在内的六个植物物种比较了 NUPT 和 NUMT 的大小、年龄和位置：最大的插入与细胞器 DNA 差异最小（即最近发生），它们的位置在拟南芥和高粱中与转座子正相关，在葡萄和大豆中负相关（Michalovova 等 2013）。
-- 在 33 份葡萄材料的长读长组装中，NUMT 有 212 到 431 个，NUPT 有 95 到 205 个；栽培葡萄中 NUMT 更多，野生葡萄中 NUPT 占优（Hou 等 2025）。
-- 对细胞器项目的意义：来自核拷贝的读段可能被误当成细胞器读段。TIPPo 的设计目标之一就是降低核内细胞器 DNA 插入对组装的影响（Xian 等 2025）；在一项主图研究中，NUMT 对拟南芥线粒体基因组结构频率的估计影响很大，对水稻影响较弱（He 等 2023）。
-- 本仓库：[第 5 章](05_numt_nupt.zh.md)。
+- NUPT 是核基因组中源自质体的 DNA 序列。与质体起源早期的大规模转移不同，NUPT 的形成至今仍在持续，现有证据支持其存在阶段性形成、扩增和长期固定，并倾向与特定转座子超家族重叠（Carretero-Paulet 等 2026）。对 30 个被子植物物种的调查同样表明，NUPT 由持续与阶段性两种机制共同塑造（Marczuk-Rojas 等 2025）。NUMT 则是对应的核内线粒体 DNA 插入；对九个植物物种的分析发现 Numt 插入在外显子区域富集（Ko 和 Kim 2016）。
+- 一项涵盖葡萄等六个植物物种的比较研究考察了 NUPT 和 NUMT 的长度、年龄与分布位置：最长的插入与细胞器 DNA 序列分化最小（即形成时间最近），其分布位置在拟南芥和高粱中与转座子呈正相关，而在葡萄和大豆中呈负相关（Michalovova 等 2013）。
+- 在 33 份葡萄材料的长读长组装中，各材料检出 212 到 431 个 NUMT 和 95 到 205 个 NUPT；栽培葡萄中 NUMT 更为丰富，野生葡萄中则以 NUPT 占优（Hou 等 2025）。
+- 核内插入序列在细胞器基因组分析中具有直接干扰：来自核拷贝的读段容易被误判为细胞器读段。TIPPo 在设计上专门降低核内细胞器 DNA 插入对组装的干扰（Xian 等 2025）；在主图研究中，NUMT 对拟南芥线粒体基因组结构频率估计的影响很大，对水稻的影响则较弱（He 等 2023）。
+- 更多内容见[第 5 章](05_numt_nupt.zh.md)。
 
 ### RNA 编辑
 
-- 在陆地植物中，线粒体和叶绿体的 RNA 编辑主要是 C 到 U（有些植物还有 U 到 C）；它可以改变编码序列、产生 AUG 起始密码子、消除提前出现的终止密码子，并影响剪接和 RNA 稳定性（Small 等 2020）。DNA 本身不变，所以编辑位点要靠 RNA-seq 找出，或根据序列保守性预测。
-- 靠保守性预测：PREP-Mt 在编辑会提高蛋白与同源蛋白保守性的位置预测编辑；在 370 条序列上，60,263 个胞嘧啶中 97.9% 分类正确，灵敏度 82.2%（Mower 2005）。PREP suite 另有用于叶绿体基因的 PREP-Cp 和用于自备比对的 PREP-Aln（Mower 2009）。PREPACT 是用于分析、预测和整理植物型 RNA 编辑的网络服务（Lenz 等 2018）。
-- 葡萄的例子：*V. vinifera* 线粒体的 RNA-seq 支持编码区 401 个 C 到 U 转换和非编码 RNA 中另外 44 个修饰（Picardi 等 2010）；一项温度研究在叶绿体中发现 122 个编辑位点，在线粒体中发现 627 个（Zhang 等 2020）。
-- 没有 RNA 序列数据时，RNA 编辑会使基因识别变难（Lang 等 2023），所以注释和编辑最好一起规划。
-- 本仓库：[第 6 章](06_heteroplasmy_rna_editing.zh.md)。
+- 陆地植物线粒体和叶绿体中的 RNA 编辑以 C 到 U 为主（部分植物也存在 U 到 C）；这类编辑可改变编码序列、产生 AUG 起始密码子、消除提前终止密码子，并影响剪接与 RNA 稳定性（Small 等 2020）。由于 DNA 序列本身并未改变，编辑位点须通过 RNA-seq 检出，或依据序列保守性预测。
+- 基于保守性的预测工具会筛选经编辑后能提高同源蛋白保守性的位点。在 370 条序列的测试中，PREP-Mt 对 60,263 个胞嘧啶的分类准确率达 97.9%，灵敏度为 82.2%（Mower 2005）。PREP suite 进一步提供面向叶绿体基因的 PREP-Cp 和支持用户自备比对的 PREP-Aln（Mower 2009），PREPACT 则提供用于分析、预测和整理植物型 RNA 编辑的网络服务（Lenz 等 2018）。
+- 在葡萄中，*V. vinifera* 线粒体 RNA-seq 数据支持编码区 401 个 C 到 U 转换及非编码 RNA 中的 44 处修饰（Picardi 等 2010）；一项温度响应研究则在叶绿体和线粒体中分别检出 122 个和 627 个编辑位点（Zhang 等 2020）。
+- 缺乏 RNA 测序数据时，RNA 编辑会增加基因识别的难度（Lang 等 2023），因此基因注释与编辑分析宜统筹规划。
+- 更多内容见[第 6 章](06_heteroplasmy_rna_editing.zh.md)。
 
 ### 异质性
 
-- 线粒体异质性指一个细胞中共存不同的线粒体基因型；在植物里，通常占优势的主基因组伴随着亚化学计量的分子（亚基因组，sublimon）（Woloszynska 2010）。一些核基因的修复和重组功能丢失后，异位重组、基因组不稳定和异质性都会增加（Gualberto 和 Newton 2017）。
-- 能报告异质性的工具：NOVOPlasty 含一种检测个体内多态性的方法（Dierckxsens 等 2020）；Oatk 论文对 195 个植物物种报告了结构复杂性、异质性和细胞器间 DNA 交换的发现（Zhou 等 2025）。
-- 本仓库：[第 6 章](06_heteroplasmy_rna_editing.zh.md)和[第 7 章](07_inheritance_cytonuclear.zh.md)。
+- 线粒体异质性指单个细胞内共存不同的线粒体基因型；在植物中，通常占主导的主基因组往往伴随亚化学计量分子（亚基因组，sublimon）（Woloszynska 2010）。部分核编码修复和重组基因缺失后，异位重组、基因组不稳定性及异质性均会升高（Gualberto 和 Newton 2017）。
+- 在能够报告此类变异的工具中，NOVOPlasty 内置了个体内多态性检测方法（Dierckxsens 等 2020），Oatk 论文则对 195 个植物物种的结构复杂性、异质性以及细胞器间 DNA 交换给出了分析结果（Zhou 等 2025）。
+- 更多内容见[第 6 章](06_heteroplasmy_rna_editing.zh.md)和[第 7 章](07_inheritance_cytonuclear.zh.md)。
 
 ## 按分析步骤列工具
 
-每一行写的是来源说明这个工具做什么。某个工具能否用于具体的葡萄数据，这里不作断言；现有各章列出了各 README 给出的限制。`scripts/wrappers/` 里的文件只打印命令，没有在真实读段上运行过（见[主页](../README.zh.md#包装脚本)）。
+下表各行仅概括所引论文或代码仓库声明的功能，不对其在特定葡萄数据集上的适用性作断言；各 README 提及的局限均汇总于相应章节。`scripts/wrappers/` 中的脚本仅用于打印命令，尚未在真实测序读段上运行过（见[主页](../README.zh.md#包装脚本)）。
 
 ### 组装
 
@@ -94,7 +94,7 @@
 | HiMT | 用 HiFi 读段一键组装叶绿体和线粒体基因组，带图形界面 | HiFi | Tang 等 2025；[tang-shuyuan/HiMT](https://github.com/tang-shuyuan/HiMT) |
 | MitoHiFi | 用 HiFi 读段或重叠群组装并注释线粒体基因组；已用于 374 个动物和真菌线粒体基因组；README 第 6 节：仍未针对植物线粒体或叶绿体优化，但可用 `-c` 处理你认为是细胞器的重叠群 | HiFi | Uliano-Silva 等 2023；[marcelauliano/MitoHiFi](https://github.com/marcelauliano/MitoHiFi) |
 
-更多细节和限制：[第 2 章](02_assembly.zh.md)。
+详见[第 2 章](02_assembly.zh.md)的工具说明与局限。
 
 ### 组装图与替代构型
 
@@ -104,7 +104,7 @@
 | SAGBAC | 找出发生重组的重复序列对，把植物线粒体基因组重建为图（应用于三个 *Oenothera* 基因组） | Fischer 等 2022 |
 | GSAT | 构建线粒体主图的图工具；应用于水稻和拟南芥 | He 等 2023 |
 
-更多细节：[第 3 章](03_graphs_conformations.zh.md)。
+详见[第 3 章](03_graphs_conformations.zh.md)。
 
 ### 注释
 
@@ -117,7 +117,7 @@
 | MFannot | 用 profile HMM、协方差模型和内含子检测注释线粒体基因组（也可用于质体基因组）；其网页说明对植物线粒体基因组的注释效果较差 | Lang 等 2023；[MFannotWeb](https://megasun.bch.umontreal.ca/apps/mfannotweb/about) |
 | AGORA | 以 NCBI 或自带参考序列为依据，用 BLAST 注释真核生物的线粒体和质体基因组 | Jung 等 2018；[网页应用](https://bigdata.dongguk.edu/gene_project/AGORA/) |
 
-更多细节：[第 4 章](04_annotation_visualization.zh.md)。
+详见[第 4 章](04_annotation_visualization.zh.md)。
 
 ### NUPT 与 NUMT 检测，以及细胞器污染
 
@@ -129,7 +129,7 @@
 | TIPPo | 组装出细胞器基因组之后，作者用它们找出 NUPT 和 NUMT 插入 | Xian 等 2025 |
 | 葡萄的 HiFi 组装 | 用长读长的核基因组和细胞器基因组组装逐份统计 NUMT 和 NUPT | Hou 等 2025 |
 
-更多细节：[第 5 章](05_numt_nupt.zh.md)。
+详见[第 5 章](05_numt_nupt.zh.md)。
 
 ### RNA 编辑检测与预测
 
@@ -142,7 +142,7 @@
 | REDItools | 用于从高通量测序数据检测 RNA 编辑的 Python 脚本集；摘要没有把它限定在植物细胞器 | Picardi 和 Pesole 2013 |
 | PREP suite | 网络编辑预测器，依据蛋白在物种间的保守性预测 C 到 U 位点：PREP-Mt 用于线粒体基因，PREP-Cp 用于叶绿体基因，PREP-Aln 用于你提供的比对 | Mower 2009 |
 
-用 RNA-seq 检测编辑需要把读段比对到细胞器组装上，条件允许时再加上匹配的 DNA 读段，因为基因组变异和读段错误看起来可能像编辑（Wang 等 2016；Wu 等 2018）。更多细节：[第 6 章](06_heteroplasmy_rna_editing.zh.md)。
+基于 RNA-seq 检出编辑位点时，需将读段比对至细胞器基因组组装，并在条件允许时配对同一样本的 DNA 读段，以免将基因组变异或读段错误误判为 RNA 编辑（Wang 等 2016；Wu 等 2018）。详见[第 6 章](06_heteroplasmy_rna_editing.zh.md)。
 
 ### 可视化
 
@@ -156,20 +156,20 @@
 
 ## 参考流程
 
-从测序数据到一个经过检查的细胞器基因组的一条路线。图 4 画出了它；[`scripts/wrappers/`](../scripts/wrappers/) 里的封装脚本给出了第 2、3 步的示例命令。
+以下流程给出一条从测序数据到质控后细胞器基因组的参考路线。图 4 示意了这八个步骤，[`scripts/wrappers/`](../scripts/wrappers/) 中的封装脚本提供了第 2、3 步的示例命令。
 
-1. **数据与问题。** 决定需要质体基因组、线粒体基因组还是两者，以及编辑是否重要（重要的话要规划 RNA-seq）。短读长适合质体基因组；重复序列或重组重要时，长读长更有帮助（Zhou 等 2023；Kozik 等 2019）。
-2. **质体基因组组装。** 短读长用 GetOrganelle 或 NOVOPlasty；长读长用 ptGAUL。在 Freudenthal 等（2020）对七个组装工具的基准测试中，推荐默认用 GetOrganelle，失败时用 Fast-Plast 作后备，两者都失败再试 NOVOPlasty 或手动调整参数。
-3. **线粒体基因组组装。** HiFi 读段用 Oatk、PMAT、TIPPo 或 HiMT；GetOrganelle 也能用短读长组装线粒体基因组（Jin 等 2020）。MitoHiFi 为动物和真菌线粒体基因组而设计，可用来收尾一条你认为是植物线粒体基因组的重叠群（其 README 第 6 节；Uliano-Silva 等 2023）。预期得到的是图，而不是一个环。
-4. **检查图。** 在 Bandage 中打开；用重复序列对模型或主图模型（SAGBAC、GSAT）列出替代构型，保留它们，不要硬凑成一个环。
-5. **注释。** 质体基因组：GeSeq、PGA 或 CPGAVAS2。线粒体基因组：被子植物先用 PMGA，再用 MFannot、AGORA 或 GeSeq 交叉检查。含内含子和反式剪接的基因要手工检查。
-6. **图谱与 IR 连接点。** 用 OGDRAW 或 Chloroplot 画图，用 CPGView 补充外显子、内含子和重复序列的细节，用 IRscope 画 IR 连接点，并把长度和基因顺序与下面已发表的 *Vitis* 基因组比较。
-7. **核内插入。** 用细胞器基因组作查询，以 BLASTN 搜索核基因组组装，需要时用 Chlomito 或 ODNA 去除细胞器污染，并标注 NUPT 和 NUMT 片段（Marczuk-Rojas 等 2025；Song 等 2024）。
-8. **RNA 编辑与异质性。** 用 REDO、RES-Scanner 或 REDItools 从 RNA-seq 检测编辑位点，用 Deepred-Mt、PREP suite 或 PREPACT 预测；报告 NOVOPlasty 或 Oatk 输出中的异质性变异及其读段支持。
+1. 先明确目标基因组与测序方案，确定需要质体基因组、线粒体基因组还是两者兼顾，若关注 RNA 编辑则同步规划 RNA-seq。短读长适合常规质体基因组组装，当重复序列或重组较为关键时，长读长更具优势（Zhou 等 2023；Kozik 等 2019）。
+2. 组装质体基因组时，短读长可用 GetOrganelle 或 NOVOPlasty，长读长可用 ptGAUL。在 Freudenthal 等（2020）针对七款组装工具的基准测试中，GetOrganelle 为推荐默认方案，失败时以 Fast-Plast 作为备选，两者均失败时再尝试 NOVOPlasty 或手动调参。
+3. 组装线粒体基因组时，HiFi 读段可选用 Oatk、PMAT、TIPPo 或 HiMT，短读长也可尝试 GetOrganelle（Jin 等 2020）。MitoHiFi 虽面向动物与真菌线粒体基因组开发，但据其 README 第 6 节说明，也可用于收尾已判定为植物线粒体的候选重叠群（Uliano-Silva 等 2023）。这一步的预期产物通常是组装图，而非单一环状序列。
+4. 在 Bandage 中检查组装图，结合重复序列对模型或主图模型（SAGBAC、GSAT）列出替代构型，保留这些异构体而不要强行拼成单一圆环。
+5. 质体基因组注释可用 GeSeq、PGA 或 CPGAVAS2；被子植物线粒体基因组建议优先使用 PMGA，并以 MFannot、AGORA 或 GeSeq 交叉核验，同时手工检查含内含子及反式剪接的基因。
+6. 用 OGDRAW 或 Chloroplot 绘制基因组图谱，用 CPGView 补充外显子、内含子和重复序列细节，用 IRscope 绘制 IR 连接点图，并将总长度与基因顺序同下文已发表的 *Vitis* 基因组对照。
+7. 以组装好的细胞器基因组作为查询序列，用 BLASTN 检索核基因组组装；必要时借助 Chlomito 或 ODNA 剔除细胞器污染，并标注 NUPT 与 NUMT 片段（Marczuk-Rojas 等 2025；Song 等 2024）。
+8. 用 REDO、RES-Scanner 或 REDItools 从 RNA-seq 中检出 RNA 编辑位点，并以 Deepred-Mt、PREP suite 或 PREPACT 辅助预测；同时报告 NOVOPlasty 或 Oatk 输出中的异质性变异及其读段支持度。
 
 ## 葡萄的细胞器基因组
 
-作为示例使用的已发表细胞器基因组和数据集。长度和数量来自所引论文的摘要或正文。
+下表汇总了本指南作为示例使用的已发表葡萄细胞器基因组与数据集，所有长度与数量均取自所引论文的摘要或正文。
 
 | 基因组或数据集 | 内容 | 来源与记录 |
 |---|---|---|
@@ -183,13 +183,13 @@
 | 葡萄的 RNA 编辑 | 由 RNA-seq 得到的线粒体编辑（Picardi 等 2010）；温度变化下的叶绿体和线粒体编辑（Zhang 等 2020） | 见“概念” |
 | 葡萄的 NUPT 与 NUMT | 含葡萄的六物种比较（Michalovova 等 2013）；33 份材料（Hou 等 2025） | 见“概念” |
 
-33 份材料的论文和较早的品种论文在[第 8 章](08_vitis.zh.md)和[第 9 章](09_pangenome_popgen.zh.md)中讨论。
+上述 33 份材料的研究与早期品种调查将在[第 8 章](08_vitis.zh.md)和[第 9 章](09_pangenome_popgen.zh.md)中进一步讨论。
 
 ## 还可以去哪里看
 
-- 核基因组泛基因组图、PAV 和剂量：[vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome)。
-- 古 DNA 损伤与真实性鉴定：[grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna)。
-- 每个文件夹一篇经典论文：[genomics-theory-mining](https://github.com/Xuzhen-Li/genomics-theory-mining)。
+- [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome) 涵盖核基因组泛基因组图、PAV 与剂量。
+- [grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna) 涵盖古 DNA 损伤与真实性鉴定。
+- [genomics-theory-mining](https://github.com/Xuzhen-Li/genomics-theory-mining) 按每个文件夹一篇经典论文的方式整理文献。
 
 ## 本页用到的来源
 

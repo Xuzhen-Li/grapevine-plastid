@@ -2,9 +2,9 @@
 
 [中文](KNOWLEDGE_MAP.zh.md) · [Home page](../README.md)
 
-This page is the entry to the repository as a knowledge base on plant plastid and mitochondrial genomes. It explains the main ideas, lists tools for each analysis step with the paper or repository behind them, and gives one reference route. Grapevine (*Vitis*) is the worked example. The chapters [`docs/01_overview.md`](01_overview.md) to [`docs/09_pangenome_popgen.md`](09_pangenome_popgen.md) and the [catalogue](../catalog/CATALOG.tsv) hold the detail for each tool; this page links to them.
+This page is the entry guide to the repository's knowledge base on plant plastid and mitochondrial genomes. It introduces the core structural and analytical concepts, lists the main tools for each analysis step alongside their primary papers or repositories, and outlines one reference workflow using grapevine (*Vitis*) as the worked example. Details for each tool are held in [`docs/01_overview.md`](01_overview.md) through [`docs/09_pangenome_popgen.md`](09_pangenome_popgen.md) and in the [catalogue](../catalog/CATALOG.tsv), which are linked throughout.
 
-Every statement on this page that cites a paper was checked against that paper (the abstract, or the full text for the figures). Statements about a tool repository were checked against that repository README. The papers are listed under [Sources used on this page](#sources-used-on-this-page). Nothing here comes from private or unpublished data.
+Every claim citing a paper was verified against that publication (the abstract, or the full text for the figures), and every statement about a software repository was checked against its README. Full citations appear under [Sources used on this page](#sources-used-on-this-page); nothing here draws on private or unpublished data.
 
 ## Contents
 
@@ -25,7 +25,7 @@ Every statement on this page that cites a paper was checked against that paper (
 | 3 | [Concepts on one page](figures/guide/03_organelle_concepts_schematic.png) | Plastome four-part layout and IR junctions, mitochondrial repeats and sub-circles, NUPT and NUMT, RNA editing and heteroplasmy | Schematic made for this repository, CC BY 4.0. Only the plastome region lengths and the count of 113 unique genes are real data (Jansen et al. 2006) |
 | 4 | [Reference route](figures/guide/04_reference_route.png) | The eight steps of the [reference workflow](#reference-workflow) with example tools | Schematic made for this repository, CC BY 4.0 |
 
-Captions and the script that draws figures 3 and 4 are in [`figures/guide/`](figures/guide/README.md).
+Full captions and the script generating figures 3 and 4 are kept in [`figures/guide/`](figures/guide/README.md).
 
 ![Concepts on one page](figures/guide/03_organelle_concepts_schematic.png)
 
@@ -33,52 +33,52 @@ Captions and the script that draws figures 3 and 4 are in [`figures/guide/`](fig
 
 ### Plastome: four parts
 
-- A plastid (chloroplast) genome of most land plants maps as one circle with four parts: a large single-copy region (LSC), a small single-copy region (SSC), and two copies of an inverted repeat (IRa and IRb) that separate them. The *Vitis vinifera* plastome is 160,928 bp, with an inverted repeat of 26,358 bp (each copy), a small single-copy region of 19,065 bp and a large single-copy region of 89,147 bp; its gene content and order are identical to many other unrearranged angiosperm plastomes, including tobacco (Jansen et al. 2006).
-- Two later grapevine plastomes were reported with almost the same layout: cultivar Kyoho has 160,928 bp with LSC 89,148 bp, SSC 19,072 bp and IR 26,354 bp (Guo et al. 2020a), and its bud mutant Feng Zao has 160,927 bp (Guo et al. 2020b). Small length differences between assemblies of one species are therefore normal and are not by themselves a sign of a different structure.
-- Figure 1 shows the same four-part layout as a map for another species, and figure 3, panel A, draws the *Vitis* numbers.
-- In this repository: [chapter 1](01_overview.md) and the original drawing [`figures/F1_vitis_plastome_four_part.svg`](../figures/F1_vitis_plastome_four_part.svg).
+- In most land plants, the plastid (chloroplast) genome maps to a single circular molecule with a quadripartite organisation: a large single-copy region (LSC) and a small single-copy region (SSC) separated by two copies of an inverted repeat (IRa and IRb). The *Vitis vinifera* plastome spans 160,928 bp, comprising an 89,147 bp LSC, a 19,065 bp SSC, and two 26,358 bp IR copies; its gene content and order match those of many unrearranged angiosperm plastomes, including tobacco (Jansen et al. 2006).
+- Two subsequent grapevine assemblies display nearly identical dimensions: cultivar Kyoho totals 160,928 bp (LSC 89,148 bp, SSC 19,072 bp, IR 26,354 bp; Guo et al. 2020a), and its bud mutant Feng Zao totals 160,927 bp (Guo et al. 2020b). Minor length discrepancies among assemblies of the same species are routine and do not by themselves indicate structural rearrangement.
+- Figure 1 illustrates this four-part architecture on a circular map from another species, and figure 3, panel A, shows the *Vitis* values.
+- See [chapter 1](01_overview.md) and the original drawing [`figures/F1_vitis_plastome_four_part.svg`](../figures/F1_vitis_plastome_four_part.svg) for further detail.
 
 ### Inverted-repeat boundaries and IR shifts
 
-- The boundaries between the inverted repeat and the single-copy regions can move between lineages. In a comparison of 69 pairs of closely related species from 52 families of angiosperms, gymnosperms and ferns, synonymous substitution rates were on average 3.7 times slower in IR genes than in single-copy genes, and genes that moved from the single-copy region into the IR showed lower rates, while genes moved from the IR into the single-copy region showed higher rates (Zhu et al. 2016).
-- Junction plots make such shifts visible: IRscope draws the genetic architecture of up to ten chloroplast genomes around the sites where the inverted repeats meet the short and long single-copy regions (Amiryousefi et al. 2018), and Chloroplot can show minor mismatches between the two IR copies (Zheng et al. 2020).
-- Long repeats can make complete plastome assembly from short reads difficult, leading to misassemblies and spurious rearrangements; a long-read pipeline, ptGAUL, was written for this problem (Zhou et al. 2023).
-- In this repository: [chapter 3](03_graphs_conformations.md) (graphs and alternative forms) and [chapter 4](04_annotation_visualization.md) (junction plots).
+- The boundaries between the inverted repeats and the single-copy regions can shift across lineages. Across 69 pairs of closely related species spanning 52 families of angiosperms, gymnosperms, and ferns, synonymous substitution rates were on average 3.7 times lower in IR genes than in single-copy genes; genes that moved from a single-copy region into the IR showed reduced rates, whereas genes moved from the IR into a single-copy region showed elevated rates (Zhu et al. 2016).
+- Junction plots make these boundary shifts straightforward to inspect. IRscope renders the genetic architecture of up to ten chloroplast genomes across the sites where the inverted repeats meet the short and long single-copy regions (Amiryousefi et al. 2018), while Chloroplot can display minor mismatches between the two IR copies (Zheng et al. 2020).
+- Long repeats complicate complete plastome assembly from short reads, leading to misassemblies and spurious rearrangements; the long-read pipeline ptGAUL was written specifically to address this problem (Zhou et al. 2023).
+- See [chapter 3](03_graphs_conformations.md) (graphs and alternative forms) and [chapter 4](04_annotation_visualization.md) (junction plots) for further detail.
 
 ### Plant mitogenomes: recombination and multipartite structure
 
-- Angiosperm mitochondrial genomes are unusually dynamic because recombination involving repeated sequences generates subgenomic forms and genomic variation even within one species (Gualberto and Newton 2017).
-- In lettuce, many repeat pairs act as recombination sites that give several alternative arrangements (isoforms); long-read and short-read data showed a complex set of isoforms in each species, microscopy of *Lactuca sativa* mitochondrial DNA showed linear, branched and circular molecules, and the authors conclude that a single circular map is not an accurate description (Kozik et al. 2019). Figure 2 reproduces their isoform figure.
-- Sizes and architectures vary widely. Fully sequenced plant mitochondrial genomes span a more than 100-fold range, from 66 kb in *Viscum scurruloideum* to 11,000 kb in *Silene conica*, and some species have linear or multichromosomal genomes (Wu et al. 2022). The two largest *Silene* genomes are 6.7 and 11.3 Mb with 59 and 128 circular-mapping chromosomes (Sloan et al. 2012); the cucumber mitochondrial genome (1685 kb) maps as three largely autonomous circular chromosomes of 1556, 84 and 45 kb (Alverson et al. 2011).
-- Graph-based models describe this structure directly: a master graph for rice and thale cress (He et al. 2023) and a repeat-pair model for three *Oenothera* genomes (Fischer et al. 2022).
-- In grapevine, the mitochondrial genome of *V. vinifera* is 773,279 nt long and 42.4% of the *Vitis* chloroplast genome has been incorporated into it (Goremykin et al. 2009); long-read assemblies of 33 grapevine accessions range from 663.16 kb (*V. rotundifolia*) to 817.37 kb (cultivar Carmenere) with 108 to 129 genes (Hou et al. 2025).
-- In this repository: [chapter 1](01_overview.md), [chapter 3](03_graphs_conformations.md) and the original drawing [`figures/F4_mitogenome_graph_schematic.svg`](../figures/F4_mitogenome_graph_schematic.svg).
+- Angiosperm mitochondrial genomes are unusually dynamic because repeat-mediated recombination generates subgenomic forms and genomic variation even within a single species (Gualberto and Newton 2017).
+- In lettuce, many repeat pairs act as recombination sites that produce alternative genomic arrangements (isoforms). Combined long-read and short-read data revealed a complex set of isoforms in each species, and microscopy of *Lactuca sativa* mitochondrial DNA showed linear, branched, and circular molecules, leading the authors to conclude that a single circular map is not an accurate description (Kozik et al. 2019). Figure 2 reproduces their isoform diagram.
+- Mitogenome sizes and architectures vary widely across plants. Fully sequenced plant mitochondrial genomes span a more than 100-fold range, from 66 kb in *Viscum scurruloideum* to 11,000 kb in *Silene conica*, with linear and multichromosomal configurations occurring in some species (Wu et al. 2022). The two largest *Silene* mitogenomes reach 6.7 and 11.3 Mb across 59 and 128 circular-mapping chromosomes, respectively (Sloan et al. 2012), while the 1685 kb cucumber mitochondrial genome maps as three largely autonomous circular chromosomes of 1556, 84, and 45 kb (Alverson et al. 2011).
+- Graph-based models represent this architecture directly, including a master graph built for rice and thale cress (He et al. 2023) and a repeat-pair model applied to three *Oenothera* genomes (Fischer et al. 2022).
+- In grapevine, the *V. vinifera* mitochondrial genome spans 773,279 nt and incorporates 42.4% of the *Vitis* chloroplast genome (Goremykin et al. 2009). Long-read assemblies across 33 grapevine accessions range from 663.16 kb in *V. rotundifolia* to 817.37 kb in cultivar Carmenere and contain 108 to 129 genes (Hou et al. 2025).
+- See [chapter 1](01_overview.md), [chapter 3](03_graphs_conformations.md), and the original drawing [`figures/F4_mitogenome_graph_schematic.svg`](../figures/F4_mitogenome_graph_schematic.svg) for further detail.
 
 ### NUPT and NUMT
 
-- NUPTs are nuclear DNA sequences of plastid origin; unlike the early bulk transfer at the origin of plastids, their formation is ongoing, with evidence for episodic formation, proliferation and long-term fixation, and a preferential overlap with some transposable-element superfamilies (Carretero-Paulet et al. 2026). In a survey of 30 angiosperm species NUPTs were formed by both continuous and episodic mechanisms (Marczuk-Rojas et al. 2025). NUMTs are the matching insertions of mitochondrial DNA; a survey of nine plant species found Numt insertions enriched in exon regions (Ko and Kim 2016).
-- Six plant species, including grapevine, were compared for NUPT and NUMT size, age and position: the largest insertions were the least diverged from organelle DNA (so most recent), and their position correlated positively with transposable elements in *Arabidopsis* and sorghum but negatively in grapevine and soybean (Michalovova et al. 2013).
-- In 33 grapevine accessions, long-read assemblies gave 212 to 431 NUMTs and 95 to 205 NUPTs; NUMTs were more abundant in cultivated grapes and NUPTs dominated in wild grapes (Hou et al. 2025).
-- Why this matters for an organelle project: reads from nuclear copies can be mistaken for organelle reads. TIPPo was designed to reduce the influence of nuclear insertions of organellar DNA on assembly (Xian et al. 2025), and in a master-graph study NUMTs strongly affected the frequency estimates of structures in the thale cress mitogenome but only weakly in rice (He et al. 2023).
-- In this repository: [chapter 5](05_numt_nupt.md).
+- NUPTs are nuclear DNA sequences of plastid origin. Rather than reflecting only the early bulk transfer at plastid origin, their formation remains ongoing, with evidence for episodic formation, proliferation, long-term fixation, and preferential overlap with certain transposable-element superfamilies (Carretero-Paulet et al. 2026). A survey of 30 angiosperm species likewise found that NUPTs arise through both continuous and episodic mechanisms (Marczuk-Rojas et al. 2025). NUMTs are the corresponding nuclear insertions of mitochondrial DNA; across nine plant species, Numt insertions were enriched in exon regions (Ko and Kim 2016).
+- A comparative study of six plant species, including grapevine, examined NUPT and NUMT size, age, and position: the largest insertions were least diverged from organellar DNA (indicating the most recent integrations), and insertion positions correlated positively with transposable elements in *Arabidopsis* and sorghum but negatively in grapevine and soybean (Michalovova et al. 2013).
+- Long-read assemblies across 33 grapevine accessions yielded 212 to 431 NUMTs and 95 to 205 NUPTs, with NUMTs more abundant in cultivated grapes and NUPTs predominating in wild grapes (Hou et al. 2025).
+- Nuclear insertions matter directly in organelle projects because reads originating from nuclear copies can be mistaken for organellar reads. TIPPo was designed to limit the confounding effect of nuclear insertions of organellar DNA during assembly (Xian et al. 2025), and in a master-graph study NUMTs strongly affected structural frequency estimates in the thale cress mitogenome while having only weak effects in rice (He et al. 2023).
+- See [chapter 5](05_numt_nupt.md) for further detail.
 
 ### RNA editing
 
-- In land plants, RNA editing in mitochondria and chloroplasts is mostly C-to-U (and U-to-C in some plants); it can change coding sequences, create AUG start codons, remove premature stop codons, and affect splicing and RNA stability (Small et al. 2020). The DNA is not changed, so editing sites are found from RNA-seq or predicted from sequence conservation.
-- Prediction by conservation: PREP-Mt predicts editing at sites where an edit would raise protein conservation with homologues; on 370 sequences it classified 97.9% of 60,263 cytidines correctly, with sensitivity 82.2% (Mower 2005). The PREP suite adds PREP-Cp for chloroplast genes and PREP-Aln for alignments you provide (Mower 2009). PREPACT is a web service for analysing, predicting and cataloguing plant-type RNA editing (Lenz et al. 2018).
-- Grapevine examples: RNA-seq of *V. vinifera* mitochondria supported 401 C-to-U conversions in coding regions and 44 changes in non-coding RNAs (Picardi et al. 2010); a temperature study found 122 editing sites in the chloroplast and 627 in mitochondria (Zhang et al. 2020).
-- RNA editing can make gene identification hard without RNA sequence data (Lang et al. 2023), so annotation and editing are best planned together.
-- In this repository: [chapter 6](06_heteroplasmy_rna_editing.md).
+- In land plants, organellar RNA editing in mitochondria and chloroplasts is predominantly C-to-U (with U-to-C editing occurring in some plants); these edits can alter coding sequences, create AUG start codons, remove premature stop codons, and influence splicing and RNA stability (Small et al. 2020). Because the DNA sequence itself is unaltered, editing sites must be detected from RNA-seq or predicted from sequence conservation.
+- Conservation-based tools predict editing at positions where an edit increases protein conservation with homologues. Across 370 sequences, PREP-Mt classified 97.9% of 60,263 cytidines correctly with 82.2% sensitivity (Mower 2005). The PREP suite adds PREP-Cp for chloroplast genes and PREP-Aln for user-supplied alignments (Mower 2009), and PREPACT provides a web service for analysing, predicting, and cataloguing plant-type RNA editing (Lenz et al. 2018).
+- In grapevine, mitochondrial RNA-seq of *V. vinifera* supported 401 C-to-U conversions in coding regions and 44 changes in non-coding RNAs (Picardi et al. 2010), while a temperature-response study detected 122 editing sites in the chloroplast and 627 in mitochondria (Zhang et al. 2020).
+- RNA editing can complicate gene identification in the absence of RNA sequence data (Lang et al. 2023), so genome annotation and editing analysis are best planned together.
+- See [chapter 6](06_heteroplasmy_rna_editing.md) for further detail.
 
 ### Heteroplasmy
 
-- Mitochondrial heteroplasmy is the coexistence of divergent mitochondrial genotypes in a cell; in plants the usually prevalent main genome is accompanied by substoichiometric molecules (sublimons) (Woloszynska 2010). Loss of some nuclear repair and recombination genes increases ectopic recombination, genome instability and heteroplasmy (Gualberto and Newton 2017).
-- Tools that report it: NOVOPlasty includes a method for detecting intra-individual polymorphisms (Dierckxsens et al. 2020), and the Oatk paper reports insights into structural complexity, heteroplasmy and DNA exchange between organelles for 195 plant species (Zhou et al. 2025).
-- In this repository: [chapter 6](06_heteroplasmy_rna_editing.md) and [chapter 7](07_inheritance_cytonuclear.md).
+- Mitochondrial heteroplasmy is the coexistence of divergent mitochondrial genotypes within a single cell; in plants, the usually predominant main genome co-occurs with substoichiometric molecules known as sublimons (Woloszynska 2010). Loss of certain nuclear repair and recombination genes increases ectopic recombination, genome instability, and heteroplasmy (Gualberto and Newton 2017).
+- Among assembly tools that report such variation, NOVOPlasty includes a method for detecting intra-individual polymorphisms (Dierckxsens et al. 2020), while the Oatk study documents structural complexity, heteroplasmy, and DNA exchange between organelles across 195 plant species (Zhou et al. 2025).
+- See [chapter 6](06_heteroplasmy_rna_editing.md) and [chapter 7](07_inheritance_cytonuclear.md) for further detail.
 
 ## Tools by analysis step
 
-Each row says what the source says the tool does. Whether a tool works for a given grape data set is not claimed here; the existing chapters list the caveats each README gives. The `scripts/wrappers/` files only print commands and have not been run on real reads (see the [home page](../README.md#software-wrappers)).
+Each table entry summarises the capabilities reported by the cited paper or repository without claiming that a tool will succeed on any given grapevine dataset; caveats from each README are listed in the individual chapters. The files in `scripts/wrappers/` print commands only and have not been run on real reads (see the [home page](../README.md#software-wrappers)).
 
 ### Assembly
 
@@ -94,7 +94,7 @@ Each row says what the source says the tool does. Whether a tool works for a giv
 | HiMT | One-click chloroplast and mitochondrial assembly from HiFi reads with a graphical interface | HiFi | Tang et al. 2025; [tang-shuyuan/HiMT](https://github.com/tang-shuyuan/HiMT) |
 | MitoHiFi | Mitogenome assembly and annotation from HiFi reads or contigs; used for 374 animal and fungal mitogenomes; README section 6: still not optimized for plant mitochondria or chloroplasts, but `-c` can finish a contig you consider to be one | HiFi | Uliano-Silva et al. 2023; [marcelauliano/MitoHiFi](https://github.com/marcelauliano/MitoHiFi) |
 
-More detail and caveats: [chapter 2](02_assembly.md).
+See [chapter 2](02_assembly.md) for full details and caveats.
 
 ### Assembly graphs and alternative forms
 
@@ -104,7 +104,7 @@ More detail and caveats: [chapter 2](02_assembly.md).
 | SAGBAC | Identifies recombining repeat pairs and reconstructs plant mitochondrial genomes as a graph (applied to three *Oenothera* genomes) | Fischer et al. 2022 |
 | GSAT | Graph-based toolkit that builds mitochondrial master graphs; applied to rice and thale cress | He et al. 2023 |
 
-More detail: [chapter 3](03_graphs_conformations.md).
+See [chapter 3](03_graphs_conformations.md) for further detail.
 
 ### Annotation
 
@@ -117,7 +117,7 @@ More detail: [chapter 3](03_graphs_conformations.md).
 | MFannot | Annotation of mitochondrial genomes (and plastid genomes) with profile HMMs, covariance models and intron detection; its web page says annotation of plant mitochondrial genomes is less effective | Lang et al. 2023; [MFannotWeb](https://megasun.bch.umontreal.ca/apps/mfannotweb/about) |
 | AGORA | BLAST-based annotation of mitochondrial and plastid genomes of eukaryotes against references from NCBI or your own | Jung et al. 2018; [web application](https://bigdata.dongguk.edu/gene_project/AGORA/) |
 
-More detail: [chapter 4](04_annotation_visualization.md).
+See [chapter 4](04_annotation_visualization.md) for further detail.
 
 ### NUPT and NUMT detection, and organelle contamination
 
@@ -129,7 +129,7 @@ More detail: [chapter 4](04_annotation_visualization.md).
 | TIPPo | After assembling the organelle genomes, the authors used them to find NUPT and NUMT insertions | Xian et al. 2025 |
 | HiFi assemblies of grapevine | NUMTs and NUPTs counted per accession with long-read nuclear and organelle assemblies | Hou et al. 2025 |
 
-More detail: [chapter 5](05_numt_nupt.md).
+See [chapter 5](05_numt_nupt.md) for further detail.
 
 ### RNA-editing calling and prediction
 
@@ -142,7 +142,7 @@ More detail: [chapter 5](05_numt_nupt.md).
 | REDItools | Suite of Python scripts for high-throughput detection of RNA editing from next-generation sequencing data; the abstract does not limit it to plant organelles | Picardi and Pesole 2013 |
 | PREP suite | Web editors that predict C-to-U sites from the conservation of proteins across species: PREP-Mt for mitochondrial genes, PREP-Cp for chloroplast genes and PREP-Aln for alignments you provide | Mower 2009 |
 
-Calling from RNA-seq needs reads mapped to the organelle assembly and, where possible, matching DNA reads, because genome variants and read errors can look like edits (Wang et al. 2016; Wu et al. 2018). More detail: [chapter 6](06_heteroplasmy_rna_editing.md).
+Calling editing sites from RNA-seq requires mapping reads to the organelle assembly and, where available, pairing them with matched DNA reads so that genomic variants and read errors are not mistaken for RNA edits (Wang et al. 2016; Wu et al. 2018). See [chapter 6](06_heteroplasmy_rna_editing.md) for further detail.
 
 ### Visualisation
 
@@ -156,20 +156,20 @@ Calling from RNA-seq needs reads mapped to the organelle assembly and, where pos
 
 ## Reference workflow
 
-One route from sequencing data to a checked organelle genome. Figure 4 draws it; the wrappers in [`scripts/wrappers/`](../scripts/wrappers/) show example commands for steps 2 and 3.
+The workflow below traces one route from sequencing data to a checked organelle genome. Figure 4 diagrams the eight steps, and the wrappers in [`scripts/wrappers/`](../scripts/wrappers/) provide example commands for steps 2 and 3.
 
-1. **Data and question.** Decide whether you need the plastome, the mitogenome or both, and whether editing matters (then plan RNA-seq). Short reads suit plastomes; long reads help when repeats or recombination matter (Zhou et al. 2023; Kozik et al. 2019).
-2. **Plastome assembly.** GetOrganelle or NOVOPlasty from short reads; ptGAUL from long reads. In the seven-assembler benchmark of Freudenthal et al. (2020), GetOrganelle is the recommended default, Fast-Plast the back-up if it fails, and NOVOPlasty or manual parameter tuning if both fail.
-3. **Mitogenome assembly.** Oatk, PMAT, TIPPo or HiMT from HiFi reads; GetOrganelle can also assemble mitochondrial genomes from short reads (Jin et al. 2020). MitoHiFi, built for animal and fungal mitogenomes, can finish a contig that you consider to be a plant mitogenome (its README, section 6; Uliano-Silva et al. 2023). Expect a graph, not one circle.
-4. **Check the graph.** Open it in Bandage; use repeat-pair or master-graph models (SAGBAC, GSAT) to list the alternative forms, and keep them instead of forcing one circle.
-5. **Annotate.** Plastome: GeSeq, PGA or CPGAVAS2. Mitogenome: PMGA first for angiosperms, with MFannot, AGORA or GeSeq as cross-checks. Check intron-containing and trans-spliced genes by hand.
-6. **Maps and IR junctions.** Draw maps with OGDRAW or Chloroplot, add exon, intron and repeat detail with CPGView, plot the IR junctions with IRscope, and compare lengths and gene order with the published *Vitis* genomes below.
-7. **Nuclear insertions.** Search the nuclear assembly with BLASTN using the organelle genomes as queries, remove organelle contamination with Chlomito or ODNA where needed, and label NUPT and NUMT segments (Marczuk-Rojas et al. 2025; Song et al. 2024).
-8. **RNA editing and heteroplasmy.** Call editing sites from RNA-seq with REDO, RES-Scanner or REDItools and predict with Deepred-Mt, the PREP suite or PREPACT; report heteroplasmic variants from NOVOPlasty or Oatk output with their read support.
+1. Scope the target genome and sequencing design first, deciding whether the study needs the plastome, the mitogenome, or both, and planning RNA-seq if RNA editing is of interest. Short reads suit plastomes, whereas long reads help when repeats or recombination matter (Zhou et al. 2023; Kozik et al. 2019).
+2. Assemble the plastome using GetOrganelle or NOVOPlasty from short reads, or ptGAUL from long reads. In the seven-assembler benchmark of Freudenthal et al. (2020), GetOrganelle is the recommended default, Fast-Plast serves as the fallback if it fails, and NOVOPlasty or manual parameter tuning is used when both fail.
+3. Assemble the mitogenome from HiFi reads with Oatk, PMAT, TIPPo, or HiMT; GetOrganelle can also assemble mitochondrial genomes from short reads (Jin et al. 2020). MitoHiFi, built for animal and fungal mitogenomes, can finish a contig already considered to represent a plant mitogenome (section 6 of its README; Uliano-Silva et al. 2023). Expect an assembly graph rather than a single circle.
+4. Inspect the assembly graph in Bandage, then apply repeat-pair or master-graph models (SAGBAC, GSAT) to enumerate alternative conformations, retaining those forms rather than forcing a single circle.
+5. Annotate plastomes with GeSeq, PGA, or CPGAVAS2. For angiosperm mitogenomes, start with PMGA and cross-check the output with MFannot, AGORA, or GeSeq, inspecting intron-containing and trans-spliced genes manually.
+6. Generate genome maps with OGDRAW or Chloroplot, add exon, intron, and repeat detail with CPGView, plot the IR junctions with IRscope, and compare lengths and gene order against the published *Vitis* genomes below.
+7. Screen the nuclear assembly with BLASTN using the organelle genomes as queries, remove organelle contamination with Chlomito or ODNA where needed, and label NUPT and NUMT segments (Marczuk-Rojas et al. 2025; Song et al. 2024).
+8. Call RNA editing sites from RNA-seq with REDO, RES-Scanner, or REDItools and predict editing with Deepred-Mt, the PREP suite, or PREPACT; report heteroplasmic variants from NOVOPlasty or Oatk output together with their read support.
 
 ## Grapevine organelle genomes
 
-Published organelle genomes and data sets used as the worked example. Lengths and counts are from the abstract or text of the cited paper.
+The table below gathers the published grapevine organelle genomes and datasets used as the worked example across this guide; all lengths and counts are taken from the abstract or text of the cited paper.
 
 | Genome or data set | What it is | Source and record |
 |---|---|---|
@@ -183,13 +183,13 @@ Published organelle genomes and data sets used as the worked example. Lengths an
 | RNA editing in grape | Mitochondrial editing from RNA-seq (Picardi et al. 2010); chloroplast and mitochondrial editing under temperature change (Zhang et al. 2020) | see Concepts |
 | NUPT and NUMT in grapevine | Six-species comparison including grapevine (Michalovova et al. 2013); 33 accessions (Hou et al. 2025) | see Concepts |
 
-The 33-accession paper and the older cultivar papers are discussed in [chapter 8](08_vitis.md) and [chapter 9](09_pangenome_popgen.md).
+Both the 33-accession study and the earlier cultivar surveys are examined in [chapter 8](08_vitis.md) and [chapter 9](09_pangenome_popgen.md).
 
 ## Where else to look
 
-- Nuclear pangenome graphs, PAV and dosage: [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome).
-- Ancient DNA damage and authentication: [grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna).
-- One classic paper per folder: [genomics-theory-mining](https://github.com/Xuzhen-Li/genomics-theory-mining).
+- [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome) covers nuclear pangenome graphs, PAV, and dosage.
+- [grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna) covers ancient DNA damage and authentication.
+- [genomics-theory-mining](https://github.com/Xuzhen-Li/genomics-theory-mining) collects one classic paper per folder.
 
 ## Sources used on this page
 
