@@ -34,6 +34,10 @@ Christensen (2014, full text) discussed why plant mitochondrial mutation and “
 
 Kozik et al. (2019, full text), in *PLOS Genetics*, titled their paper “The alternative reality of plant mitochondrial DNA: One ring does not rule them all.” The work assembles and compares mitochondrial genomes of domesticated (*Lactuca sativa*) and wild (*L. saligna* and *L. serriola*) lettuce, interpreted as a graph of alternative structures rather than a single master circle — not *Arabidopsis*. Chapter 3 returns to this point with assembly tools.
 
+![Recombination across repeats turns the major isoform of a plant mitochondrial genome into minor isoforms.](../figures/verified_20261224/S11_mito2019_fig5_isoform_recombination_schematic.png)
+
+*Recombination across repeats turns the major isoform of a plant mitochondrial genome into minor isoforms.* Kozik A et al. (2019). The alternative reality of plant mitochondrial DNA: one ring does not rule them all. *PLOS Genetics* 15, Fig. 5 (schematic part). [doi:10.1371/journal.pgen.1008373](https://doi.org/10.1371/journal.pgen.1008373) (PMC6742443). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 For grape, Hou et al. (JIPB 2025, full text) reported mitochondrial assemblies across the same 33 accessions:
 
 > “The assembled mitochondrial genomes ranged in size from 663.16 kb (*Vitis rotundifolia*: Vmu) to 817.37 kb (*Vitis vinifera* cv. Carmenere: Vca) and contained 108–129 genes. … The GC content of the mitochondrial genomes has remained relatively consistent, with an average of approximately 44%. The proportion of TEs in the mitochondrial genome is about 22% (Tables S2, S3).”

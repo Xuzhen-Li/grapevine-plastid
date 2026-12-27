@@ -4,6 +4,10 @@ Birky（2001，仅摘要）综述线粒体和叶绿体基因的遗传，指出�
 
 2026 年 JXB 综述（全文，doi:10.1093/jxb/erag075）写：杂交和多倍化把分歧的核基因组与母系遗传的细胞器放在一起，常常打断呼吸和光合作用所需的核质共适应。该综述还讨论白化、不育或杂交衰退，以及育种中的细胞质雄性不育。
 
+![细胞质基因组（质体与线粒体）垂直传递方式的谱系：从母系、双亲到父系。](../figures/verified_20261224/S09_inheritance2025_fig2_cytoplasmic_transmission_spectrum.png)
+
+*细胞质基因组（质体与线粒体）垂直传递方式的谱系：从母系、双亲到父系。* Chung KP（2025），*Plant Physiology*，Fig. 2。[doi:10.1093/plphys/kiaf168](https://doi.org/10.1093/plphys/kiaf168)（PMC12079397）。许可：CC BY 4.0；从已发表原图裁出，其余内容未改动。
+
 Hou 等（JIPB 2025，全文）是第 1、5 章已引用的葡萄驯化研究：33 份材料的泛线粒体、泛质体和单倍型解析核基因组；线粒体结构变异导致驯化过程中 1 个 *cox* 和 2 个 *rpl* 基因重复；NUMT 相关候选基因包括 *PFD1*。
 
 论断—出处表见 [07_inheritance_cytonuclear.md](07_inheritance_cytonuclear.md)。

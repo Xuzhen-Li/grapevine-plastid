@@ -38,6 +38,10 @@ They also wrote: “The best performance overall, both on simulated and real dat
 
 The GitHub README (https://github.com/bichangwei/PMAT) states that “PMAT is an efficient assembly toolkit for assembling plant mitogenomes using third-generation (HiFi/CLR/ONT) sequencing data. PMAT can also be used to assemble chloroplast genomes or animal mitogenomes.” It documents an `autoMito` one-step mode and a `graphBuild` mode. The README says Canu > v2.0 or NextDenovo “is required for CLR or ONT sequencing data” (a correction step before assembly). We did not run either mode. Version 1.5.3 appears in the README “Version” section.
 
+![Assembly and alignment graphs of four eudicot mitogenomes assembled with PMAT (Arabidopsis, sunflower, apple, Cuscuta europaea).](../figures/verified_20261224/pmat2024_fig3_eudicot_mitogenome_graphs.png)
+
+*Assembly and alignment graphs of four eudicot mitogenomes assembled with PMAT (Arabidopsis, sunflower, apple, Cuscuta europaea).* Bi C, Shen F, Han F et al. (2024). PMAT: an efficient plant mitogenome assembly toolkit using low-coverage HiFi sequencing data. *Horticulture Research* 11, Fig. 3. [doi:10.1093/hr/uhae023](https://doi.org/10.1093/hr/uhae023). Licence: CC BY 4.0; reproduced unchanged.
+
 **Oatk** (Zhou et al. 2025, Genome Biology, full text; prefer this paper over the 2024 preprint) describes three ingredients in the abstract:
 
 > “Here we introduce a novel tool that employs a syncmer-based assembler for rapid assembly graph construction, integrates a profile-HMM database for robust organelle identification, and leverages a new search method to find the best supported path through the assembly graph. We describe high-quality organelle assemblies for 195 plant species, demonstrating improvements over other methods, and providing multiple insights into structural complexity, heteroplasmy, and DNA exchange between organelles.”
@@ -49,6 +53,10 @@ oatk -k 1001 -c 30 -t 8 --nhmmscan /bin/nhmmscan -m embryophyta_mito.fam -p embr
 ```
 
 The `-c 30` value is the Arabidopsis example in that README, not a grape default. The same README says a proper coverage threshold helps “filter out the nuclear genome and numts” and, “as an empirical instruction, this parameter can be set as 5-10 times the value of nuclear sequence coverage.”
+
+![Plastome structures from Oatk: assembly graphs for four representative plastomes (including the regular Arabidopsis LSC-IRa-SSC-IRb structure), summary statistics across 195 plastomes, and read self-alignment plots.](../figures/verified_20261224/oatk2025_fig2_plastome_assembly_graphs_v3.png)
+
+*Plastome structures from Oatk: assembly graphs for four representative plastomes (including the regular Arabidopsis LSC-IRa-SSC-IRb structure), summary statistics across 195 plastomes, and read self-alignment plots.* Zhou C, Brown M, Blaxter M et al. (2025). Oatk: a de novo assembly tool for complex plant organelle genomes. *Genome Biology* 26, Fig. 2. [doi:10.1186/s13059-025-03676-6](https://doi.org/10.1186/s13059-025-03676-6). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
 
 **HiMT** (Tang et al. 2025, *Plant Communications*, full text) is described as a user-friendly toolkit for one-click chloroplast and mitochondrial assembly from HiFi reads, “particularly for plant species.” The abstract says it “automatically estimates read coverage depth and employs a fixed k-mer prefix strategy to minimize computational demands, making it suitable for use on standard laptops,” and that it has a GUI and interactive quality reports. It “is freely available to non-commercial users at https://github.com/tang-shuyuan/HiMT.” The README we opened lists `himt assemble -i hifi.fa -o output_dir -t 10` and also documents a `-d ONT/CLR` option. The paper and README should be read together on the licence (non-commercial, as stated in the paper).
 

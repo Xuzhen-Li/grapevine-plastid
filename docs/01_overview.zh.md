@@ -34,6 +34,10 @@ Christensen（2014，全文）讨论了植物线粒体的修复和“junk”DNA�
 
 Kozik 等（2019，全文）的题名就是 “The alternative reality of plant mitochondrial DNA: One ring does not rule them all。” 他们组装并比较了栽培莴苣（*Lactuca sativa*）和野生莴苣（*L. saligna*、*L. serriola*）的线粒体基因组，并把它们理解成多种结构组成的图，而不是单一主环。对象是莴苣属，不是拟南芥。第 3 章会回到组装工具上的这一点。
 
+![重复序列之间的重组使植物线粒体基因组的主异构体产生次要异构体。](../figures/verified_20261224/S11_mito2019_fig5_isoform_recombination_schematic.png)
+
+*重复序列之间的重组使植物线粒体基因组的主异构体产生次要异构体。* Kozik A 等（2019），*PLOS Genetics* 15，Fig. 5（示意图部分）。[doi:10.1371/journal.pgen.1008373](https://doi.org/10.1371/journal.pgen.1008373)（PMC6742443）。许可：CC BY 4.0；从已发表原图裁出，其余内容未改动。
+
 在葡萄里，Hou 等（JIPB 2025，全文）对同一组 33 份材料的线粒体组装写：
 
 > “The assembled mitochondrial genomes ranged in size from 663.16 kb (*Vitis rotundifolia*: Vmu) to 817.37 kb (*Vitis vinifera* cv. Carmenere: Vca) and contained 108–129 genes. … The GC content of the mitochondrial genomes has remained relatively consistent, with an average of approximately 44%. The proportion of TEs in the mitochondrial genome is about 22% (Tables S2, S3).”

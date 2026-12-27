@@ -22,6 +22,18 @@ The project page in the paper and the README we opened is https://github.com/qux
 
 **IRscope** (Amiryousefi, Hyvönen and Poczai 2018, abstract only, doi:10.1093/bioinformatics/bty220) is “an online program to visualize the junction sites of chloroplast genomes.” We did not obtain a full text.
 
+![Circular maps of the complete chloroplast genomes of Vitis flexuosa (A) and V. amurensis (B), with genes colour-coded by function.](../figures/verified_20261224/vitisplastome2024_fig2_chloroplast_maps.png)
+
+*Circular maps of the complete chloroplast genomes of Vitis flexuosa (A) and V. amurensis (B), with genes colour-coded by function.* Kim JH, Kim K, Kim Y et al. (2024). Chloroplast Genomes of Vitis flexuosa and Vitis amurensis: Molecular Structure, Phylogenetic, and Comparative Analyses for Wild Plant Conservation. *Genes* 15, Fig. 2. [doi:10.3390/genes15060761](https://doi.org/10.3390/genes15060761). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
+
+![Comparison of the boundaries between the LSC, IRb, SSC and IRa regions in chloroplast genomes of V. vinifera varieties.](../figures/verified_20261224/G07_M085_vitis_plastome_IR_boundary_comparison_PMC11432254_fig2.jpg)
+
+*Comparison of the boundaries between the LSC, IRb, SSC and IRa regions in chloroplast genomes of V. vinifera varieties.* Sharko F, Petrova K, Patrushev M et al. (2024). *International Journal of Molecular Sciences* 25, Fig. 2. [doi:10.3390/ijms25189928](https://doi.org/10.3390/ijms25189928) (PMC11432254). Licence: CC BY 4.0; reproduced unchanged.
+
+![Comparison of inverted-repeat boundaries in the chloroplast genomes of Vitis species.](../figures/verified_20261224/G08_M085_vitis_species_plastome_IR_boundaries_PMC11203327_fig6.jpg)
+
+*Comparison of inverted-repeat boundaries in the chloroplast genomes of Vitis species.* Kim JH, Kim K, Kim Y et al. (2024). *Genes* 15, Fig. 6. [doi:10.3390/genes15060761](https://doi.org/10.3390/genes15060761) (PMC11203327). Licence: CC BY 4.0; reproduced unchanged.
+
 ## Claim–source table
 
 | Claim | Source | Quoted sentence or figure/table | What was read |

@@ -12,6 +12,10 @@ A 2026 *Journal of Experimental Botany* review (full text, doi:10.1093/jxb/erag0
 
 That review treats organelles as maternally inherited in the flowering-plant cases it discusses, and links cytonuclear mismatch to chlorosis, seed sterility or hybrid breakdown, and to cytoplasmic male sterility in breeding. Those are the review’s terms.
 
+![The spectrum of vertical transmission of cytoplasmic genomes (plastids and mitochondria), from maternal through biparental to paternal.](../figures/verified_20261224/S09_inheritance2025_fig2_cytoplasmic_transmission_spectrum.png)
+
+*The spectrum of vertical transmission of cytoplasmic genomes (plastids and mitochondria), from maternal through biparental to paternal.* Chung KP (2025). *Plant Physiology*, Fig. 2. [doi:10.1093/plphys/kiaf168](https://doi.org/10.1093/plphys/kiaf168) (PMC12079397). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 Hou et al. (JIPB 2025, full text) is the grape domestication study already cited in chapters 1 and 5: pan-mitogenome, pan-plastome, and haplotype-resolved nuclear genomes from 33 accessions, with NUMT-associated nuclear candidates including *PFD1*. They also reported “duplications of three specific genes during grapevine domestication (one *cox* and two *rpl* genes)” caused by structural variation in the mitogenome.
 
 ## Claim–source table
